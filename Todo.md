@@ -5,8 +5,12 @@ A centralized (service-based) manager process listening on a specific port.
 
 
 ## Msg Pulling
+Timer-driven pulling for new msgs.
+
 
 ## Inference Framework
+Just do infer
+
 
 ## Algorithms
 1. Point cloud segmentation & recognition
