@@ -1,6 +1,8 @@
 Welcome to the Gogo wiki!
 
 ## Worker Registry
+A centralized (service-based) manager process listening on a specific port.
+
 
 ## Msg Pulling
 
