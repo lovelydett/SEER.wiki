@@ -21,10 +21,10 @@ A worker is essentially an active thread with a specific core affinity and prior
 6. Scheduler.  
 The scheduler is actually a singleton keeps the state of run-time routines and workers, whenever a new routine is created or a running routine finishes, the scheduler matches the latest available routines onto free workers
 
+The detailed component design and implementation is TBC.
 
-
-## Msg Pulling
-Timer-driven pulling for new msgs.
+## P/S Mechanism
+Note that what GogoRT support is not a typical data distribution service (DDS) since its single-process nature, therefore no IPC techniques (e.g., serialization, IPC) is involved. The P/S between routines are actually inter-threads or process-local
 
 
 ## Inference Framework
